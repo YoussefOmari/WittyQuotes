@@ -53,26 +53,7 @@ class _OnboardingPageWidgetState extends State<OnboardingPageWidget>
           ),
         ],
       ),
-      'textOnPageLoadAnimation1': AnimationInfo(
-        trigger: AnimationTrigger.onPageLoad,
-        effectsBuilder: () => [
-          MoveEffect(
-            curve: Curves.easeOut,
-            delay: 200.0.ms,
-            duration: 1260.0.ms,
-            begin: Offset(0.0, 100.0),
-            end: Offset(0.0, 0.0),
-          ),
-          FadeEffect(
-            curve: Curves.easeInOut,
-            delay: 200.0.ms,
-            duration: 1260.0.ms,
-            begin: 0.0,
-            end: 1.0,
-          ),
-        ],
-      ),
-      'textOnPageLoadAnimation2': AnimationInfo(
+      'textOnPageLoadAnimation': AnimationInfo(
         trigger: AnimationTrigger.onPageLoad,
         effectsBuilder: () => [
           MoveEffect(
@@ -134,36 +115,12 @@ class _OnboardingPageWidgetState extends State<OnboardingPageWidget>
                 ClipRRect(
                   borderRadius: BorderRadius.circular(8.0),
                   child: Image.asset(
-                    'assets/images/posts_(1).png',
+                    'assets/images/icon_(3).png',
                     width: 344.28,
                     height: 465.6,
                     fit: BoxFit.contain,
                   ),
                 ).animateOnPageLoad(animationsMap['imageOnPageLoadAnimation']!),
-                Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(0.0, 20.0, 0.0, 0.0),
-                  child: Text(
-                    'WISDOM QUOTES',
-                    style: FlutterFlowTheme.of(context).headlineMedium.override(
-                          font: GoogleFonts.merriweather(
-                            fontWeight: FlutterFlowTheme.of(context)
-                                .headlineMedium
-                                .fontWeight,
-                            fontStyle: FlutterFlowTheme.of(context)
-                                .headlineMedium
-                                .fontStyle,
-                          ),
-                          letterSpacing: 0.0,
-                          fontWeight: FlutterFlowTheme.of(context)
-                              .headlineMedium
-                              .fontWeight,
-                          fontStyle: FlutterFlowTheme.of(context)
-                              .headlineMedium
-                              .fontStyle,
-                        ),
-                  ).animateOnPageLoad(
-                      animationsMap['textOnPageLoadAnimation1']!),
-                ),
                 Flexible(
                   child: Padding(
                     padding:
@@ -189,7 +146,7 @@ class _OnboardingPageWidgetState extends State<OnboardingPageWidget>
                                 .fontStyle,
                           ),
                     ).animateOnPageLoad(
-                        animationsMap['textOnPageLoadAnimation2']!),
+                        animationsMap['textOnPageLoadAnimation']!),
                   ),
                 ),
                 Padding(
